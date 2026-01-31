@@ -1,0 +1,39 @@
+[project]
+name = "allinone-onnx"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "allin1",
+    "demucs>=4.0.1",
+    "diffq>=0.2.1",
+    "madmom",
+    "numba>=0.57.0",
+    "numpy<2.0",
+    "ml-dtypes>=0.5.0",
+    "onnx>=1.16.0",
+    "onnxscript>=0.2.0",
+    "onnxruntime-gpu>=1.18.0",
+    "torch>=2.9.1",
+    "torchaudio>=2.9.1",
+    "torchcodec>=0.9.1",
+    "torchvision>=0.24.1",
+]
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cu128" },
+]
+torchvision = [
+  { index = "pytorch-cu128" },
+]
+torchaudio = [
+  { index = "pytorch-cu128" },
+]
+madmom = { git = "https://github.com/CPJKU/madmom" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

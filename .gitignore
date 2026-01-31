@@ -1,0 +1,41 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.mypy_cache
+
+# Added by cargo
+
+/target
+
+# Runtime outputs / artifacts (generated)
+debug_*/
+demix/
+demix_onnx/
+spec/
+spec_onnx/
+output/
+output_*/
+output_compare/
+output_rust/
+output_rust_*/
+samples/
+sonif/
+viz/
+
+# Analysis artifacts (generated)
+documents/
+
+# ONNX exports (large generated binaries)
+onnx/**/*.onnx
+onnx/**/*.onnx.data
+onnx/**/*.json
+
+# Release package output (upload separately, e.g. Hugging Face)
+release_dll/
